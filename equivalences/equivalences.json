@@ -1,6 +1,6 @@
 {
   "$schema": "./equivalences.schema.json",
-  "version": "2026-11-23",
+  "version": "2026-11-30",
   "manual": [
     {
       "id": "lait",
@@ -384,7 +384,7 @@
           "en:photos-uploaded"
         ],
         "nutriscore_grade": "b",
-        "unique_scans_n": 768
+        "unique_scans_n": 796
       },
       {
         "code": "5411188124689",
@@ -464,7 +464,7 @@
           "en:photos-uploaded"
         ],
         "nutriscore_grade": "c",
-        "unique_scans_n": 558
+        "unique_scans_n": 585
       },
       {
         "code": "3229820787015",
@@ -539,7 +539,7 @@
           "en:photos-uploaded"
         ],
         "nutriscore_grade": "b",
-        "unique_scans_n": 543
+        "unique_scans_n": 571
       },
       {
         "code": "3229820792132",
@@ -617,7 +617,7 @@
           "en:photos-uploaded"
         ],
         "nutriscore_grade": "c",
-        "unique_scans_n": 540
+        "unique_scans_n": 571
       },
       {
         "code": "5411188110835",
@@ -690,7 +690,7 @@
           "en:photos-uploaded"
         ],
         "nutriscore_grade": "c",
-        "unique_scans_n": 475
+        "unique_scans_n": 489
       },
       {
         "code": "5411188115366",
@@ -699,11 +699,10 @@
         "quantity": "1 L",
         "image_front_url": "https://images.openfoodfacts.org/images/products/541/118/811/5366/front_en.270.400.jpg",
         "image_front_small_url": "https://images.openfoodfacts.org/images/products/541/118/811/5366/front_en.270.200.jpg",
-        "ingredients_text": "_Ovesná složka_ (pitná voda, oves (9,8%)]], rozpustná kukuřičná vláknina, slunečnicový olej, fosforečnan vápenatý, mořská sůl, stabilizátor (guma gellan), vitaminy (B2, B12, D2).",
+        "ingredients_text": "Water, oats (9.8%), chicory root fiber, sunflower oil, tricalcium phosphate, sea salt, stabilizer (gellan gum), vitamins (B2 [riboflavin], B12 [cyanocobalamin], D [ergocalciferol]).",
         "ingredients_text_fr": "",
         "allergens_tags": [
-          "en:gluten",
-          "cs:Ovesná složka"
+          "en:gluten"
         ],
         "traces_tags": [],
         "labels_tags": [
@@ -774,7 +773,7 @@
           "en:photos-uploaded"
         ],
         "nutriscore_grade": "c",
-        "unique_scans_n": 435
+        "unique_scans_n": 455
       },
       {
         "code": "3229820787008",
@@ -839,7 +838,7 @@
           "en:photos-uploaded"
         ],
         "nutriscore_grade": "c",
-        "unique_scans_n": 368
+        "unique_scans_n": 386
       },
       {
         "code": "3229820019604",
@@ -918,7 +917,7 @@
           "en:photos-uploaded"
         ],
         "nutriscore_grade": "b",
-        "unique_scans_n": 272
+        "unique_scans_n": 286
       },
       {
         "code": "5411188110842",
@@ -998,7 +997,7 @@
           "en:photos-uploaded"
         ],
         "nutriscore_grade": "c",
-        "unique_scans_n": 250
+        "unique_scans_n": 266
       },
       {
         "code": "5411188115472",
@@ -1057,7 +1056,7 @@
           "en:photos-uploaded"
         ],
         "nutriscore_grade": "b",
-        "unique_scans_n": 247
+        "unique_scans_n": 260
       }
     ],
     "en:milks": [
@@ -5809,8 +5808,8 @@
         "product_name_fr": "Danone ALPRO® Yaourt Soja nature non sucré 400g",
         "brands": "alpro",
         "quantity": "400 g",
-        "image_front_url": "https://images.openfoodfacts.org/images/products/541/118/813/8099/front_de.153.400.jpg",
-        "image_front_small_url": "https://images.openfoodfacts.org/images/products/541/118/813/8099/front_de.153.200.jpg",
+        "image_front_url": "https://images.openfoodfacts.org/images/products/541/118/813/8099/front_en.183.400.jpg",
+        "image_front_small_url": "https://images.openfoodfacts.org/images/products/541/118/813/8099/front_en.183.200.jpg",
         "ingredients_text": "Wasser, geschälte SOJABOHNEN (10,7%), Calcium (Tricalciumcitrat), Stabilisator (Pektine), Säureregulatoren (Natriumcitrate, Citronensäure), natürliches Aroma, Meersalz, Antioxidationsmittel (stark tocopherolhaltige Extrakte, Fettsäureester der Ascorbinsäure), Vitamine (B12, B6, D2), Joghurtkulturen (S. thermophilus, L. bulgaricus). Kann SPUREN VON SCHALENFRÜCHTEN enthalten.",
         "ingredients_text_fr": "Base de SOJA (eau, fèves de SOJA décortiquées (10,7%)), citrate tricalcique, correcteurs d'acidité (citrates de sodium, acide citrique), stabilisant (pectines), arôme naturel, sel marin, antioxydants (extrait riche en tocophérols, esters d'acides gras de l'acide ascorbique), vitamines (B12, D2), ferments de yaourt (S. thermophilus, L. bulgaricus). Peut contenir des TRACES DE FRUITS À COQUE (pas d'arachides).",
         "allergens_tags": [
@@ -5831,17 +5830,19 @@
           "en:no-sugar",
           "en:plant-based"
         ],
-        "categories": "Plain soy yogurts",
+        "categories": "Soy desserts, Plain soy yogurts",
         "categories_tags": [
           "en:plant-based-foods-and-beverages",
           "en:fermented-foods",
-          "en:dairy-substitutes",
           "en:desserts",
+          "en:dairy-substitutes",
           "en:vegan-products",
           "en:non-dairy-desserts",
           "en:non-dairy-fermented-foods",
           "en:non-dairy-yogurts",
           "en:soy-milk-yogurts",
+          "en:soy-desserts",
+          "en:plain-plant-based-yogurts",
           "en:plain-soy-yogurts"
         ],
         "states_tags": [
@@ -6485,7 +6486,7 @@
         "quantity": "125 g",
         "image_front_url": "https://images.openfoodfacts.org/images/products/000/002/099/5553/front_en.380.400.jpg",
         "image_front_small_url": "https://images.openfoodfacts.org/images/products/000/002/099/5553/front_en.380.200.jpg",
-        "ingredients_text": "cocoa mass, fat reduced cocoa powder, cocoa butter, sugar, emilsifier:  soya  lecithins, vanilla extract, dark chocolate contains: cocoa solids 85% minimum",
+        "ingredients_text": "Cocoa mass, fat reduced cocoa powder, cocoa butter, sugar, emulsifier:  soya  lecithins, vanilla extract.\r\n\r\nDark chocolate contains: cocoa solids 85% minimum",
         "ingredients_text_fr": "Pâte de cacao, cacao maigre en poudre, beurre de cacao, sucre, émulsifiant : lécithines (soja) ; extrait de vanille. Traces éventuelles de fruits à coque et de lait.",
         "allergens_tags": [
           "en:soybeans"
@@ -6570,7 +6571,8 @@
           "en:european-vegetarian-union-vegan",
           "en:nutriscore-grade-e",
           "fr:ab-agriculture-biologique",
-          "fr:triman"
+          "fr:triman",
+          "fr:Fairglobe"
         ],
         "categories": "Dark chocolate bars with 70% cocoa or more",
         "categories_tags": [
@@ -8680,107 +8682,6 @@
         ],
         "nutriscore_grade": "c",
         "unique_scans_n": 9
-      },
-      {
-        "code": "3292590516192",
-        "product_name_fr": "Sorbet Chocolat Noir",
-        "brands": "Thiriet",
-        "quantity": "390 g - 500 ml",
-        "image_front_url": "https://images.openfoodfacts.org/images/products/329/259/051/6192/front_fr.3.400.jpg",
-        "image_front_small_url": "https://images.openfoodfacts.org/images/products/329/259/051/6192/front_fr.3.200.jpg",
-        "ingredients_text_fr": "Eau, sirop de sucre inverti, chocolat noir 10% (pâte de cacao, sucre, beurre de cacao, émulsifiant : lécithines (soja), arôme naturel de vanille), sucre, cacao en poudre 5%, fibre végétale, dextrose, protéine de pois, émulsifiant : mono - et diglycérides d'acides gras, épaississant : farine de graines de caroube - gomme guar.",
-        "allergens_tags": [
-          "en:soybeans"
-        ],
-        "traces_tags": [],
-        "labels_tags": [
-          "en:no-colorings"
-        ],
-        "categories": "Sorbets",
-        "categories_tags": [
-          "en:desserts",
-          "en:frozen-foods",
-          "en:frozen-desserts",
-          "en:ice-creams-and-sorbets",
-          "en:sorbets"
-        ],
-        "states_tags": [
-          "en:to-be-completed",
-          "en:nutrition-facts-completed",
-          "en:ingredients-completed",
-          "en:expiration-date-to-be-completed",
-          "en:packaging-code-completed",
-          "en:characteristics-to-be-completed",
-          "en:origins-to-be-completed",
-          "en:categories-completed",
-          "en:brands-completed",
-          "en:packaging-to-be-completed",
-          "en:quantity-completed",
-          "en:product-name-completed",
-          "en:photos-to-be-validated",
-          "en:packaging-photo-to-be-selected",
-          "en:nutrition-photo-selected",
-          "en:ingredients-photo-selected",
-          "en:front-photo-selected",
-          "en:photos-uploaded"
-        ],
-        "nutriscore_grade": "c",
-        "unique_scans_n": 5
-      },
-      {
-        "code": "3596710490936",
-        "product_name_fr": "Fraise 100% fruits",
-        "brands": "Auchan",
-        "quantity": "0.24 kg",
-        "image_front_url": "https://images.openfoodfacts.org/images/products/359/671/049/0936/front_fr.60.400.jpg",
-        "image_front_small_url": "https://images.openfoodfacts.org/images/products/359/671/049/0936/front_fr.60.200.jpg",
-        "ingredients_text_fr": "Purée de fraise 65%, jus de pomme concentré, eau, jus de cassis à base de concentré, fibre d'agrumes, jus concentré de betterave. Traces éventuelles de céréales contenant du gluten (avoine et blé), d'arachides et d'autres fruits à coque.",
-        "allergens_tags": [
-          "en:gluten",
-          "en:peanuts"
-        ],
-        "traces_tags": [
-          "en:gluten",
-          "en:nuts",
-          "en:peanuts"
-        ],
-        "labels_tags": [
-          "en:in-braille",
-          "en:no-added-sugar",
-          "en:nutriscore",
-          "en:nutriscore-grade-a"
-        ],
-        "categories": "Strawberry sorbets",
-        "categories_tags": [
-          "en:desserts",
-          "en:frozen-foods",
-          "en:frozen-desserts",
-          "en:ice-creams-and-sorbets",
-          "en:sorbets",
-          "en:strawberry-sorbets"
-        ],
-        "states_tags": [
-          "en:to-be-completed",
-          "en:nutrition-facts-completed",
-          "en:ingredients-completed",
-          "en:expiration-date-to-be-completed",
-          "en:packaging-code-to-be-completed",
-          "en:characteristics-to-be-completed",
-          "en:origins-to-be-completed",
-          "en:categories-completed",
-          "en:brands-completed",
-          "en:packaging-to-be-completed",
-          "en:quantity-completed",
-          "en:product-name-completed",
-          "en:photos-validated",
-          "en:packaging-photo-selected",
-          "en:nutrition-photo-selected",
-          "en:ingredients-photo-selected",
-          "en:front-photo-selected",
-          "en:photos-uploaded"
-        ],
-        "nutriscore_grade": "a",
-        "unique_scans_n": 2
       },
       {
         "code": "4056489447924",
