@@ -1,6 +1,6 @@
 {
   "$schema": "./equivalences.schema.json",
-  "version": "2026-12-07",
+  "version": "2026-12-14",
   "manual": [
     {
       "id": "lait",
@@ -308,8 +308,8 @@
       {
         "code": "5411188112709",
         "product_name": "Geröstete Mandel Ohne Zucker",
-        "product_name_fr": "Lait Amande Grillée Sans Sucres",
-        "brands": "alpro, Danone Belux nv",
+        "product_name_fr": "Lait d’amandes grillées",
+        "brands": "alpro",
         "quantity": "1 l",
         "image_front_url": "https://images.openfoodfacts.org/images/products/541/118/811/2709/front_en.927.400.jpg",
         "image_front_small_url": "https://images.openfoodfacts.org/images/products/541/118/811/2709/front_en.927.200.jpg",
@@ -356,9 +356,9 @@
           "en:beverages",
           "en:plant-based-foods",
           "en:dairy-substitutes",
+          "en:plant-based-beverages",
           "en:milk-substitutes",
           "en:nuts-and-their-products",
-          "en:plant-based-beverages",
           "en:plant-based-milk-alternatives",
           "en:nut-based-drinks",
           "en:almond-based-drinks"
@@ -543,7 +543,7 @@
       },
       {
         "code": "3229820792132",
-        "product_name_fr": "Avoine",
+        "product_name_fr": "Avoine Bio",
         "brands": "Bjorg",
         "quantity": "1l",
         "image_front_url": "https://images.openfoodfacts.org/images/products/322/982/079/2132/front_fr.193.400.jpg",
@@ -557,13 +557,14 @@
         ],
         "labels_tags": [
           "en:organic",
-          "en:eu-organic",
-          "en:non-eu-agriculture",
-          "en:certified-b-corporation",
           "en:eu-agriculture",
+          "en:eu-organic",
+          "en:fsc",
+          "en:non-eu-agriculture",
+          "en:planet-score",
+          "en:certified-b-corporation",
           "en:eu-non-eu-agriculture",
           "en:fr-bio-01",
-          "en:fsc",
           "en:fsc-mix",
           "en:green-dot",
           "en:it-bio-005",
@@ -573,27 +574,27 @@
           "en:made-in-spain",
           "en:new-recipe",
           "en:no-added-sugar",
-          "en:planet-score",
           "en:planet-score-grade-a",
           "fr:ab-agriculture-biologique",
           "fr:triman",
           "en:Es-eco-033-cl"
         ],
-        "categories": "Oat-based drinks, Unsweetened beverages",
+        "categories": "Unsweetened beverages, Oat-based drinks",
         "categories_tags": [
           "en:beverages-and-beverages-preparations",
           "en:plant-based-foods-and-beverages",
           "en:beverages",
           "en:plant-based-foods",
           "en:cereals-and-potatoes",
-          "en:dairy-substitutes",
           "en:cereals-and-their-products",
-          "en:milk-substitutes",
+          "en:dairy-substitutes",
           "en:plant-based-beverages",
+          "en:milk-substitutes",
+          "en:oats-and-their-products",
           "en:plant-based-milk-alternatives",
           "en:cereal-based-drinks",
-          "en:oat-based-drinks",
-          "en:unsweetened-beverages"
+          "en:unsweetened-beverages",
+          "en:oat-based-drinks"
         ],
         "states_tags": [
           "en:checked",
@@ -1055,7 +1056,7 @@
           "en:front-photo-selected",
           "en:photos-uploaded"
         ],
-        "nutriscore_grade": "b",
+        "nutriscore_grade": "d",
         "unique_scans_n": 260
       }
     ],
@@ -1639,8 +1640,8 @@
         "product_name_fr": "Avoine",
         "brands": "Auchan",
         "quantity": "1 l",
-        "image_front_url": "https://images.openfoodfacts.org/images/products/359/671/046/3824/front_fr.133.400.jpg",
-        "image_front_small_url": "https://images.openfoodfacts.org/images/products/359/671/046/3824/front_fr.133.200.jpg",
+        "image_front_url": "https://images.openfoodfacts.org/images/products/359/671/046/3824/front_fr.135.400.jpg",
+        "image_front_small_url": "https://images.openfoodfacts.org/images/products/359/671/046/3824/front_fr.135.200.jpg",
         "ingredients_text_fr": "Eau, AVOINE 10% (origine France), inuline, huile de tournesol, extrait d'algue Lithothamnium calcareum, maltodextrine, sel marin, stabilisant : gomme gellane.",
         "allergens_tags": [
           "en:gluten"
@@ -1662,15 +1663,16 @@
           "en:beverages",
           "en:plant-based-foods",
           "en:dairies",
-          "en:seeds",
           "en:cereals-and-potatoes",
-          "en:dairy-substitutes",
+          "en:seeds",
           "en:cereals-and-their-products",
+          "en:dairy-substitutes",
+          "en:plant-based-beverages",
           "en:milk-substitutes",
           "en:milks-liquid-and-powder",
-          "en:plant-based-beverages",
           "en:cereal-grains",
           "en:milks",
+          "en:oats-and-their-products",
           "en:plant-based-milk-alternatives",
           "en:cereal-based-drinks",
           "en:homogenized-milks",
@@ -1708,8 +1710,8 @@
         "product_name_fr": "Boisson amande sans sucres ajoutés",
         "brands": "Auchan",
         "quantity": "1 l",
-        "image_front_url": "https://images.openfoodfacts.org/images/products/359/671/048/1118/front_fr.127.400.jpg",
-        "image_front_small_url": "https://images.openfoodfacts.org/images/products/359/671/048/1118/front_fr.127.200.jpg",
+        "image_front_url": "https://images.openfoodfacts.org/images/products/359/671/048/1118/front_fr.129.400.jpg",
+        "image_front_small_url": "https://images.openfoodfacts.org/images/products/359/671/048/1118/front_fr.129.200.jpg",
         "ingredients_text_fr": "Eau, AMANDE 2% (Europe, Etats-Unis), extrait d'algue Lithothamnium calcareum, sel marin, stabilisant : gomme gellane.",
         "allergens_tags": [
           "en:nuts"
@@ -1728,10 +1730,10 @@
           "en:plant-based-foods",
           "en:dairies",
           "en:dairy-substitutes",
+          "en:plant-based-beverages",
           "en:milk-substitutes",
           "en:milks-liquid-and-powder",
           "en:nuts-and-their-products",
-          "en:plant-based-beverages",
           "en:milks",
           "en:plant-based-milk-alternatives",
           "en:homogenized-milks",
@@ -1831,8 +1833,8 @@
         "product_name_fr": "Boisson végétale NOISETTE",
         "brands": "Auchan",
         "quantity": "1 l",
-        "image_front_url": "https://images.openfoodfacts.org/images/products/359/671/045/3689/front_fr.138.400.jpg",
-        "image_front_small_url": "https://images.openfoodfacts.org/images/products/359/671/045/3689/front_fr.138.200.jpg",
+        "image_front_url": "https://images.openfoodfacts.org/images/products/359/671/045/3689/front_fr.140.400.jpg",
+        "image_front_small_url": "https://images.openfoodfacts.org/images/products/359/671/045/3689/front_fr.140.200.jpg",
         "ingredients_text_fr": "Eau, sucre, NOISETTE 2,5% (origine UE/Non UE), extrait d'algue Lithothamnium calcareum, sel marin stabilisant : gomme gellane.",
         "allergens_tags": [
           "en:nuts"
@@ -1852,10 +1854,10 @@
           "en:dairies",
           "en:frozen-foods",
           "en:dairy-substitutes",
+          "en:plant-based-beverages",
           "en:milk-substitutes",
           "en:milks-liquid-and-powder",
           "en:nuts-and-their-products",
-          "en:plant-based-beverages",
           "en:milks",
           "en:plant-based-milk-alternatives",
           "en:homogenized-milks",
@@ -4288,7 +4290,8 @@
         ],
         "traces_tags": [],
         "labels_tags": [
-          "en:no-lactose"
+          "en:no-lactose",
+          "fr:triman"
         ],
         "categories": "Lactose-free creams, fr:Spécialités laitières",
         "categories_tags": [
@@ -4385,11 +4388,11 @@
       },
       {
         "code": "3760253220378",
-        "product_name_fr": "Affiné végétal aux noix de cajou",
+        "product_name_fr": "Jil",
         "brands": "Jay & Joy",
         "quantity": "",
-        "image_front_url": "https://images.openfoodfacts.org/images/products/376/025/322/0378/front_fr.38.400.jpg",
-        "image_front_small_url": "https://images.openfoodfacts.org/images/products/376/025/322/0378/front_fr.38.200.jpg",
+        "image_front_url": "https://images.openfoodfacts.org/images/products/376/025/322/0378/front_fr.57.400.jpg",
+        "image_front_small_url": "https://images.openfoodfacts.org/images/products/376/025/322/0378/front_fr.57.200.jpg",
         "ingredients_text_fr": "Noix de cajou 46%, eau, amandes bio, lait de coco, sel, ferments",
         "allergens_tags": [
           "en:nuts"
@@ -4397,15 +4400,16 @@
         "traces_tags": [],
         "labels_tags": [
           "en:vegetarian",
+          "en:no-gluten",
           "en:organic",
           "en:eu-agriculture",
           "en:eu-organic",
+          "en:no-lactose",
           "en:non-eu-agriculture",
           "en:vegan",
           "en:eu-non-eu-agriculture",
           "en:fr-bio-01",
           "en:made-in-france",
-          "en:no-lactose",
           "en:the-vegan-society"
         ],
         "categories": "Cheese substitutes",
@@ -5989,7 +5993,7 @@
       },
       {
         "code": "3273220181027",
-        "product_name_fr": "sojade nature",
+        "product_name_fr": "Nature",
         "brands": "Sojade",
         "quantity": "400 g",
         "image_front_url": "https://images.openfoodfacts.org/images/products/327/322/018/1027/front_fr.142.400.jpg",
@@ -6860,9 +6864,9 @@
       {
         "code": "4056489471264",
         "product_name": "Edelbitter Mild 90%",
-        "product_name_fr": "chocolat noir J.D GROSS",
+        "product_name_fr": "90 % CACAO CHOCOLAT NOIR",
         "brands": "J.D: Gross",
-        "quantity": "125 gram",
+        "quantity": "125g",
         "image_front_url": "https://images.openfoodfacts.org/images/products/405/648/947/1264/front_en.122.400.jpg",
         "image_front_small_url": "https://images.openfoodfacts.org/images/products/405/648/947/1264/front_en.122.200.jpg",
         "ingredients_text": "Kakaomasse, Kakaobutter, fettarmes Kakaopulver, Zucker, Emulgator: Lecithine (Soja); Vanilleextrakt.\r\nKann Spuren von Schalenfrüchten und Milch enthalten.",
@@ -7660,13 +7664,14 @@
           "en:nutriscore",
           "en:nutriscore-grade-e"
         ],
-        "categories": "Dark chocolates",
+        "categories": "Semi-sweet dark chocolates",
         "categories_tags": [
           "en:snacks",
           "en:sweet-snacks",
           "en:cocoa-and-its-products",
           "en:chocolates",
-          "en:dark-chocolates"
+          "en:dark-chocolates",
+          "en:semi-sweet-dark-chocolates"
         ],
         "states_tags": [
           "en:to-be-completed",
@@ -9319,6 +9324,107 @@
         "unique_scans_n": 9
       },
       {
+        "code": "3292590516192",
+        "product_name_fr": "Sorbet Chocolat Noir",
+        "brands": "Thiriet",
+        "quantity": "390 g - 500 ml",
+        "image_front_url": "https://images.openfoodfacts.org/images/products/329/259/051/6192/front_fr.3.400.jpg",
+        "image_front_small_url": "https://images.openfoodfacts.org/images/products/329/259/051/6192/front_fr.3.200.jpg",
+        "ingredients_text_fr": "Eau, sirop de sucre inverti, chocolat noir 10% (pâte de cacao, sucre, beurre de cacao, émulsifiant : lécithines (soja), arôme naturel de vanille), sucre, cacao en poudre 5%, fibre végétale, dextrose, protéine de pois, émulsifiant : mono - et diglycérides d'acides gras, épaississant : farine de graines de caroube - gomme guar.",
+        "allergens_tags": [
+          "en:soybeans"
+        ],
+        "traces_tags": [],
+        "labels_tags": [
+          "en:no-colorings"
+        ],
+        "categories": "Sorbets",
+        "categories_tags": [
+          "en:desserts",
+          "en:frozen-foods",
+          "en:frozen-desserts",
+          "en:ice-creams-and-sorbets",
+          "en:sorbets"
+        ],
+        "states_tags": [
+          "en:to-be-completed",
+          "en:nutrition-facts-completed",
+          "en:ingredients-completed",
+          "en:expiration-date-to-be-completed",
+          "en:packaging-code-completed",
+          "en:characteristics-to-be-completed",
+          "en:origins-to-be-completed",
+          "en:categories-completed",
+          "en:brands-completed",
+          "en:packaging-to-be-completed",
+          "en:quantity-completed",
+          "en:product-name-completed",
+          "en:photos-to-be-validated",
+          "en:packaging-photo-to-be-selected",
+          "en:nutrition-photo-selected",
+          "en:ingredients-photo-selected",
+          "en:front-photo-selected",
+          "en:photos-uploaded"
+        ],
+        "nutriscore_grade": "c",
+        "unique_scans_n": 5
+      },
+      {
+        "code": "3596710490936",
+        "product_name_fr": "Fraise 100% fruits",
+        "brands": "Auchan",
+        "quantity": "0.24 kg",
+        "image_front_url": "https://images.openfoodfacts.org/images/products/359/671/049/0936/front_fr.60.400.jpg",
+        "image_front_small_url": "https://images.openfoodfacts.org/images/products/359/671/049/0936/front_fr.60.200.jpg",
+        "ingredients_text_fr": "Purée de fraise 65%, jus de pomme concentré, eau, jus de cassis à base de concentré, fibre d'agrumes, jus concentré de betterave. Traces éventuelles de céréales contenant du gluten (avoine et blé), d'arachides et d'autres fruits à coque.",
+        "allergens_tags": [
+          "en:gluten",
+          "en:peanuts"
+        ],
+        "traces_tags": [
+          "en:gluten",
+          "en:nuts",
+          "en:peanuts"
+        ],
+        "labels_tags": [
+          "en:in-braille",
+          "en:no-added-sugar",
+          "en:nutriscore",
+          "en:nutriscore-grade-a"
+        ],
+        "categories": "Strawberry sorbets",
+        "categories_tags": [
+          "en:desserts",
+          "en:frozen-foods",
+          "en:frozen-desserts",
+          "en:ice-creams-and-sorbets",
+          "en:sorbets",
+          "en:strawberry-sorbets"
+        ],
+        "states_tags": [
+          "en:to-be-completed",
+          "en:nutrition-facts-completed",
+          "en:ingredients-completed",
+          "en:expiration-date-to-be-completed",
+          "en:packaging-code-to-be-completed",
+          "en:characteristics-to-be-completed",
+          "en:origins-to-be-completed",
+          "en:categories-completed",
+          "en:brands-completed",
+          "en:packaging-to-be-completed",
+          "en:quantity-completed",
+          "en:product-name-completed",
+          "en:photos-validated",
+          "en:packaging-photo-selected",
+          "en:nutrition-photo-selected",
+          "en:ingredients-photo-selected",
+          "en:front-photo-selected",
+          "en:photos-uploaded"
+        ],
+        "nutriscore_grade": "a",
+        "unique_scans_n": 2
+      },
+      {
         "code": "4056489447924",
         "product_name_fr": "Suprême Framboise-Citron Ice Cream Cones",
         "brands": "Gelatelli",
@@ -9990,7 +10096,7 @@
       },
       {
         "code": "3273220181027",
-        "product_name_fr": "sojade nature",
+        "product_name_fr": "Nature",
         "brands": "Sojade",
         "quantity": "400 g",
         "image_front_url": "https://images.openfoodfacts.org/images/products/327/322/018/1027/front_fr.142.400.jpg",
