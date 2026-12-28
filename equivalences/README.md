@@ -38,7 +38,7 @@ La CI (`.github/workflows/equivalences.yml`) lance les deux vérifications à ch
 
 ## Génération de `auto`
 
-`generate.ts` (TypeScript, lancé par `tsx`) réutilise le client Open Food Facts de l'app, donc son User-Agent `MilkApp/1.0 (contact)`. Le contact vient de `EXPO_PUBLIC_OFF_CONTACT`. Pour chaque catégorie citée dans `manual` :
+`generate.ts` (TypeScript, lancé par `tsx`) réutilise le client Open Food Facts de l'app, donc son User-Agent `MilkApp/1.0 (contact)`. Le contact est celui de `src/lib/off/config.ts`, sauf si `EXPO_PUBLIC_OFF_CONTACT` en donne un autre. Pour chaque catégorie citée dans `manual` :
 
 - il cherche les produits vendus en France, triés par nombre de scans (100 résultats par page) ;
 - il garde, pour chacun des trois filtres de l'app, les 10 plus scannés que le moteur de verdict accepte :
@@ -47,6 +47,7 @@ La CI (`.github/workflows/equivalences.yml`) lance les deux vérifications à ch
   - « sans lactose » : idem, plus les produits laitiers portant le label « sans lactose ».
 
   Les trois listes sont fusionnées, donc une catégorie compte entre 10 et 30 produits. Une fiche incomplète n'est jamais retenue ;
+
 - tant que le filtre « traces exclues » a moins de 10 produits (chocolat noir, sorbets…), il lit la page suivante, jusqu'à 3 pages ;
 - il ne garde que les champs prévus par le schéma, sans le nom ni les ingrédients non français quand ils sont identiques aux versions françaises.
 
@@ -69,7 +70,7 @@ Le script **échoue sans rien écrire** dans deux cas :
 
 Si une étape échoue, rien n'est commité et GitHub envoie sa notification d'échec. Pour un workflow planifié, elle part à la dernière personne qui a modifié le cron.
 
-À configurer dans le dépôt :
+À configurer dans le dépôt, si besoin :
 
-- la variable `OFF_CONTACT` (Settings › Secrets and variables › Actions › Variables) : une adresse de contact envoyée à Open Food Facts ;
+- la variable `OFF_CONTACT` (Settings › Secrets and variables › Actions › Variables), pour envoyer à Open Food Facts une autre adresse de contact que celle du projet ;
 - l'autorisation pour les workflows de pousser sur `main`, si la branche est protégée.
