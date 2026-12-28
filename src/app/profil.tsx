@@ -34,7 +34,7 @@ export default function ProfilScreen() {
       className="bg-paper flex-1"
       contentContainerClassName="grow gap-4 px-5"
       contentContainerStyle={{ paddingTop: insets.top + 20, paddingBottom: insets.bottom + 24 }}>
-      <View className="flex-row items-center justify-between">
+      <View className="flex-row flex-wrap items-center justify-between gap-x-3">
         <Text className="font-display text-ink text-[22px] tracking-[0.9px]">MILKAPP</Text>
         <Text className="font-mono text-ink text-[11px] tracking-[1.3px]">PREMIER LANCEMENT</Text>
       </View>
@@ -71,8 +71,8 @@ export default function ProfilScreen() {
         <Pressable
           role="button"
           onPress={start}
-          className="bg-ink active:bg-ink/90 h-[60px] flex-row items-center justify-between px-5">
-          <Text className="font-display-bold text-paper text-2xl uppercase tracking-[0.5px]">
+          className="bg-ink active:bg-ink/90 h-auto min-h-[60px] py-2 flex-row items-center justify-between px-5">
+          <Text className="font-display-bold text-paper shrink text-2xl uppercase tracking-[0.5px]">
             Commencer à scanner
           </Text>
           <ArrowRight color={LABEL.paper} size={26} strokeWidth={2.5} />
@@ -82,7 +82,7 @@ export default function ProfilScreen() {
           role="button"
           disabled
           aria-disabled
-          className="border-ink h-[60px] items-center justify-center border-2 border-dashed">
+          className="border-ink h-auto min-h-[60px] py-2 items-center justify-center border-2 border-dashed">
           <Text className="font-body text-ink-muted text-[15px]">
             Choisissez un profil pour continuer
           </Text>
@@ -115,7 +115,7 @@ function ProfileCard({
       onPress={onPress}
       className={cn('border-ink gap-1.5 border-2 px-4 py-3.5', selected ? 'bg-ink' : 'bg-paper')}>
       <View className="flex-row items-center justify-between">
-        <Text className={cn('font-mono text-[11px] tracking-[1.3px]', inkClass)}>
+        <Text className={cn('font-mono shrink text-[11px] tracking-[1.3px]', inkClass)}>
           {profile.tag}
         </Text>
         <CheckSquare checked={selected} color={ink} />

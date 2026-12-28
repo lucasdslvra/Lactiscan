@@ -26,12 +26,12 @@ export function OffDisclaimer() {
 /** Open Food Facts source and licence, at the foot of the sheet. */
 export function OffSource() {
   return (
-    <Text className="font-mono text-ink-muted px-4 py-[18px] text-[10px] tracking-[1px]">
-      SOURCE :{' '}
-      <Link href={OFF_URL} className="font-mono text-link text-[10px] underline">
-        OPEN FOOD FACTS
-      </Link>{' '}
-      · LICENCE ODbL
-    </Text>
+    // The whole line is the link: the name alone would be too small to tap (48 dp).
+    <Link
+      href={OFF_URL}
+      className="font-mono text-ink-muted min-h-12 px-4 py-[18px] text-[10px] tracking-[1px]">
+      SOURCE : <Text className="font-mono text-link text-[10px] underline">OPEN FOOD FACTS</Text> ·
+      LICENCE ODbL
+    </Link>
   );
 }

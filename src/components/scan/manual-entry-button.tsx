@@ -10,12 +10,12 @@ export function ManualEntryButton() {
   return (
     <Button
       variant="ghost"
-      className="border-ink h-[52px] gap-2.5 rounded-none border-2 bg-transparent"
+      className="border-ink h-auto min-h-[52px] py-2 gap-2.5 rounded-none border-2 bg-transparent"
       onPress={() => router.push('/saisie')}>
       <Icon as={Keyboard} size={22} className="text-ink" />
       {/* `font-normal` drops the button's `font-medium`: on Android a weight on a custom
           font falls back to the system font. */}
-      <Text className="font-body-bold text-ink text-base font-normal">
+      <Text className="font-body-bold text-ink shrink text-base font-normal">
         Saisir le code à la main
       </Text>
     </Button>

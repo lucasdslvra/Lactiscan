@@ -38,9 +38,9 @@ export function EquivalenceCard({
       aria-label={`Équivalences : ${food.name}`}
       className="border-ink bg-field mx-3 mt-[22px] border-2">
       <View className="gap-1.5 px-4 pb-3.5 pt-4">
-        <View className="flex-row items-center justify-between">
+        <View className="flex-row flex-wrap items-center justify-between gap-x-3 gap-y-1">
           <Text className={MONO}>ÉQUIVALENCES</Text>
-          <Text className="bg-ink font-mono text-paper px-1.5 py-[3px] text-[11px] tracking-[1.1px]">
+          <Text className="bg-ink font-mono text-paper shrink px-1.5 py-[3px] text-[11px] tracking-[1.1px]">
             {profileLabel(settings)}
           </Text>
         </View>
@@ -78,7 +78,7 @@ export function EquivalenceCard({
       ))}
 
       <DashedRule className="mt-1" />
-      <View className="flex-row justify-between px-4 py-2.5">
+      <View className="flex-row flex-wrap justify-between gap-x-3 px-4 py-2.5">
         <Text className="font-mono text-ink-muted text-[10px] tracking-[0.8px]">
           DISPONIBLE HORS LIGNE
         </Text>
@@ -126,7 +126,7 @@ function ReplacementRow({
             compatibility.background
           )}>
           <VerdictIcon kind={compatibility.icon} color={LABEL.ink} size={12} />
-          <Text className="font-mono-semibold text-ink text-[10px] tracking-[0.8px]">
+          <Text className="font-mono-semibold text-ink shrink text-[10px] tracking-[0.8px]">
             COMPATIBLE {MODE_LABEL[replacement.mode]}
           </Text>
         </View>

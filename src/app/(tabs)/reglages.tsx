@@ -61,11 +61,11 @@ export default function ReglagesScreen() {
           role="button"
           onPress={confirmClearHistory}
           className={cn(
-            'border-verdict-milk active:bg-paper-dim h-[52px] flex-row items-center',
+            'border-verdict-milk active:bg-paper-dim h-auto min-h-[52px] py-2 flex-row items-center',
             'justify-center gap-2.5 border-2'
           )}>
           <Trash2 color={LABEL.verdictMilk} size={20} strokeWidth={2} />
-          <Text className="font-body-bold text-verdict-milk text-base">
+          <Text className="font-body-bold text-verdict-milk shrink text-base">
             Effacer l&apos;historique
           </Text>
         </Pressable>
@@ -74,25 +74,26 @@ export default function ReglagesScreen() {
 
       <Section title="À PROPOS">
         <View className="border-ink bg-field gap-2.5 border-2 p-3.5">
-          <Text className="font-body text-ink text-[15px] leading-[22px]">
+          {/* The whole sentence is the link: the name alone would be too small to tap (48 dp). */}
+          <ExternalLink
+            href="https://world.openfoodfacts.org"
+            style={{
+              fontFamily: FONTS.body,
+              color: LABEL.ink,
+              fontSize: 15,
+              lineHeight: 22,
+              paddingVertical: 13,
+            }}>
             Données produits :{' '}
-            <ExternalLink
-              href="https://world.openfoodfacts.org"
-              style={{
-                fontFamily: FONTS.bodyBold,
-                color: LABEL.link,
-                textDecorationLine: 'underline',
-              }}>
-              Open Food Facts
-            </ExternalLink>
-            , sous licence ODbL.
-          </Text>
+            <Text className="font-body-bold text-link text-[15px] underline">Open Food Facts</Text>,
+            sous licence ODbL.
+          </ExternalLink>
           <Text className="font-body text-ink text-[15px] leading-[22px]">
             Aucune donnée personnelle collectée. Historique et réglages restent sur ce téléphone.
           </Text>
           <View className="gap-2.5">
             <DashedRule />
-            <View className="flex-row justify-between">
+            <View className="flex-row flex-wrap justify-between gap-x-3">
               <Text className="font-mono text-ink text-[11px] tracking-[0.9px]">
                 MILKAPP {Constants.expoConfig?.version}
               </Text>
@@ -100,7 +101,7 @@ export default function ReglagesScreen() {
                 ANDROID · HORS STORE
               </Text>
             </View>
-            <View className="flex-row justify-between">
+            <View className="flex-row flex-wrap justify-between gap-x-3">
               <Text className="font-mono text-ink text-[11px] tracking-[0.9px]">ÉQUIVALENCES</Text>
               <Text className="font-mono text-ink text-[11px] tracking-[0.9px]">
                 VERSION DU {formatEquivalencesVersion(equivalences.version)}

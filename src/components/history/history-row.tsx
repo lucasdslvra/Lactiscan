@@ -51,7 +51,7 @@ export function HistoryRow({
       className="border-ink active:bg-paper-dim flex-row items-center gap-3 border-b-[1.5px] py-3">
       <ProductPhoto key={uri ?? 'none'} uri={uri} size="xs" />
       <View className="min-w-0 flex-1 gap-[5px]">
-        <Text numberOfLines={1} className="font-body-bold text-ink text-[15px]">
+        <Text numberOfLines={2} className="font-body-bold text-ink text-[15px]">
           {name}
         </Text>
         <VerdictBadge kind={kind} />

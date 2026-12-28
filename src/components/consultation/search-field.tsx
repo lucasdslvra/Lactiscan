@@ -16,7 +16,7 @@ export function SearchField({
   onClear: () => void;
 }) {
   return (
-    <View className="border-ink bg-field h-14 flex-row items-center gap-2 border-2 pl-3.5 pr-1">
+    <View className="border-ink bg-field min-h-14 flex-row items-center gap-2 border-2 pl-3.5 pr-1">
       <Search color={LABEL.ink} size={22} strokeWidth={2} aria-hidden />
       <TextInput
         aria-label="Rechercher un aliment"
@@ -32,14 +32,14 @@ export function SearchField({
         placeholderTextColor={LABEL.inkMuted}
         selectionColor={LABEL.link}
         style={{ fontFamily: FONTS.body }}
-        className="text-ink h-full min-w-0 flex-1 text-lg"
+        className="text-ink min-h-12 min-w-0 flex-1 text-lg"
       />
       {value.length > 0 && (
         <Pressable
           role="button"
           aria-label="Effacer la recherche"
           onPress={onClear}
-          className="active:bg-paper-dim h-11 w-11 items-center justify-center">
+          className="active:bg-paper-dim h-12 w-12 items-center justify-center">
           <X color={LABEL.ink} size={20} strokeWidth={2} />
         </Pressable>
       )}

@@ -46,10 +46,14 @@ export function ScannedProductRow({ product, last }: { product: OffProduct; last
       </View>
 
       <View className="border-ink shrink-0 flex-row border-[1.5px]">
-        <Text className="font-mono text-ink px-1.5 py-[3px] text-[10px] tracking-[0.8px]">
+        <Text
+          maxFontSizeMultiplier={1.3}
+          className="font-mono text-ink px-1.5 py-[3px] text-[10px] tracking-[0.8px]">
           NUTRI
         </Text>
-        <Text className="bg-ink font-mono-semibold text-paper px-[7px] py-[3px] text-[10px] tracking-[0.8px]">
+        <Text
+          maxFontSizeMultiplier={1.3}
+          className="bg-ink font-mono-semibold text-paper px-[7px] py-[3px] text-[10px] tracking-[0.8px]">
           {grade ?? '?'}
         </Text>
       </View>

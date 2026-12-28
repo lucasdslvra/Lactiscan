@@ -27,7 +27,7 @@ export function SuggestionChips({
             aria-pressed={active}
             onPress={() => onPick(label)}
             className={cn(
-              'border-ink h-11 justify-center border-[1.5px] px-3.5',
+              'border-ink min-h-12 justify-center border-[1.5px] px-3.5',
               active ? 'bg-ink' : 'active:bg-paper-dim'
             )}>
             <Text className={cn('font-body text-sm', active ? 'text-paper' : 'text-ink')}>

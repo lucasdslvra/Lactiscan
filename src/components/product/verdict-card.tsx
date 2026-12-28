@@ -129,7 +129,7 @@ export function VerdictCard({
         {isTraces && <TracesBand />}
         <View className={cn('gap-2.5 px-4', isTraces ? 'py-2' : 'py-3.5')}>
           <View className="flex-row items-center justify-between">
-            <Text className={cn('font-mono text-[11px] tracking-[1.3px]', variant.inkClass)}>
+            <Text className={cn('font-mono shrink text-[11px] tracking-[1.3px]', variant.inkClass)}>
               VERDICT · {MODE_LABEL[mode]}
             </Text>
             <View

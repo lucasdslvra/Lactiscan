@@ -29,7 +29,7 @@ export function ProfileBadge({ tone }: { tone: 'dark' | 'light' }) {
       aria-label={`Profil actif : ${label.toLowerCase()}. Modifier dans Réglages.`}
       onPress={() => router.navigate('/reglages')}
       className={cn(
-        'h-11 shrink flex-row items-center gap-2 self-start border-[1.5px] px-3',
+        'min-h-12 min-w-0 shrink flex-row items-center gap-2 self-start border-[1.5px] px-3',
         dark ? 'border-paper' : 'border-ink'
       )}>
       <View
@@ -38,9 +38,8 @@ export function ProfileBadge({ tone }: { tone: 'dark' | 'light' }) {
         style={{ backgroundColor: MODE_COLOR[settings.mode] }}
       />
       <Text
-        numberOfLines={1}
         className={cn(
-          'font-mono shrink text-[11px] tracking-[1.1px]',
+          'font-mono min-w-0 shrink py-1 text-[11px] tracking-[1.1px]',
           dark ? 'text-paper' : 'text-ink'
         )}>
         {label}

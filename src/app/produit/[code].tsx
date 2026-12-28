@@ -110,8 +110,10 @@ function ScanAgainButton() {
     <Button
       variant="ghost"
       onPress={scanAnotherProduct}
-      className="border-ink mt-1 h-11 rounded-none border-2">
-      <Text className="font-body-bold text-ink text-sm font-normal">Scanner un autre produit</Text>
+      className="border-ink mt-1 h-auto min-h-12 rounded-none border-2">
+      <Text className="font-body-bold text-ink shrink text-center text-sm font-normal">
+        Scanner un autre produit
+      </Text>
     </Button>
   );
 }

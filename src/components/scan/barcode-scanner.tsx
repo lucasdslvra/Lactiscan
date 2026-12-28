@@ -139,9 +139,9 @@ export function BarcodeScanner({ cameraEnabled, onRequestPermission }: BarcodeSc
         <View className="gap-2.5 px-4 pb-4 pt-2">
           {onRequestPermission && (
             <Button
-              className="bg-ink active:bg-ink/90 h-[58px] justify-between rounded-none px-5"
+              className="bg-ink active:bg-ink/90 h-auto min-h-[58px] py-2 justify-between rounded-none px-5"
               onPress={onRequestPermission}>
-              <Text className="font-display-bold text-paper text-[22px] font-normal uppercase tracking-[0.4px]">
+              <Text className="font-display-bold text-paper shrink text-[22px] font-normal uppercase tracking-[0.4px]">
                 Autoriser la caméra
               </Text>
               <Icon as={ArrowRight} size={22} strokeWidth={2.2} className="text-paper" />

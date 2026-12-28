@@ -35,8 +35,12 @@ export function OffErrorPanel({
       <Text className="font-body text-paper text-sm leading-[20px]">
         {offline ? messages.offline : messages.unavailable}
       </Text>
-      <Button onPress={onRetry} className="border-paper bg-paper mt-1 h-11 rounded-none border-2">
-        <Text className="font-body-bold text-ink text-sm font-normal">Réessayer</Text>
+      <Button
+        onPress={onRetry}
+        className="border-paper bg-paper mt-1 h-auto min-h-12 rounded-none border-2">
+        <Text className="font-body-bold text-ink shrink text-center text-sm font-normal">
+          Réessayer
+        </Text>
       </Button>
     </View>
   );

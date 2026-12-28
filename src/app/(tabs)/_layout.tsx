@@ -6,6 +6,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { FONTS, LABEL } from '@/lib/theme';
 
 const TAB_BAR_HEIGHT = 68;
+// Four labels share the width: « Consultation » is cut beyond that.
+const TAB_LABEL_MAX_SCALE = 1.1;
 
 // Every tab but the first is separated from its left neighbour by an ink rule.
 const separatedItem = { borderLeftWidth: 1.5, borderLeftColor: LABEL.ink };
@@ -22,6 +24,7 @@ function TabLabel({
   return (
     <Text
       style={{ color, fontSize: 12, fontFamily: focused ? FONTS.bodyBold : FONTS.body }}
+      maxFontSizeMultiplier={TAB_LABEL_MAX_SCALE}
       numberOfLines={1}>
       {children}
     </Text>

@@ -27,11 +27,11 @@ export function EmptyHistory() {
         role="link"
         onPress={() => router.navigate('/scan')}
         className={cn(
-          'bg-ink h-[58px] flex-row items-center justify-center gap-3 self-stretch',
+          'bg-ink h-auto min-h-[58px] py-2 flex-row items-center justify-center gap-3 self-stretch',
           'active:opacity-80'
         )}>
         <ScanBarcode color={LABEL.paper} size={24} strokeWidth={2.2} />
-        <Text className="font-display-bold text-paper text-[22px] uppercase tracking-[0.4px]">
+        <Text className="font-display-bold text-paper shrink text-[22px] uppercase tracking-[0.4px]">
           Scanner un premier produit
         </Text>
       </Pressable>

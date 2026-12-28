@@ -64,6 +64,12 @@ const ARIA_LEVEL: Partial<Record<TextVariant, string>> = {
 
 const TextClassContext = React.createContext<string | undefined>(undefined);
 
+/**
+ * The phone's font size setting applies in full to the text one reads. The big display titles
+ * (22 to 64 px) are legible already and would no longer fit the width: they grow by 20 % at most.
+ */
+const DISPLAY_FONT_MAX_SCALE = 1.2;
+
 function Text({
   className,
   asChild = false,
@@ -76,9 +82,11 @@ function Text({
   }) {
   const textClass = React.useContext(TextClassContext);
   const Component = asChild ? Slot : RNText;
+  const isDisplay = !!className?.includes('font-display');
   return (
     <Component
       className={cn(textVariants({ variant }), textClass, className)}
+      maxFontSizeMultiplier={isDisplay ? DISPLAY_FONT_MAX_SCALE : undefined}
       role={variant ? ROLE[variant] : undefined}
       aria-level={variant ? ARIA_LEVEL[variant] : undefined}
       {...props}
