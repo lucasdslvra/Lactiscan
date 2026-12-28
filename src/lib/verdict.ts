@@ -10,12 +10,7 @@ export interface VerdictSettings {
 }
 
 export type VerdictKind =
-  | 'contains-milk'
-  | 'lactose-free'
-  | 'traces'
-  | 'milk-free'
-  | 'incomplete'
-  | 'not-found';
+  'contains-milk' | 'lactose-free' | 'traces' | 'milk-free' | 'incomplete' | 'not-found';
 
 export interface Verdict {
   kind: VerdictKind;

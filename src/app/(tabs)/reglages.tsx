@@ -178,7 +178,11 @@ function ProfileRow({
         'border-ink flex-row items-start gap-3.5 border-2 p-3.5',
         selected ? 'bg-ink' : 'bg-paper'
       )}>
-      <CheckSquare checked={selected} color={selected ? LABEL.paper : LABEL.ink} className="mt-px" />
+      <CheckSquare
+        checked={selected}
+        color={selected ? LABEL.paper : LABEL.ink}
+        className="mt-px"
+      />
       <View className="flex-1 gap-[3px]">
         <Text className={cn('font-body-bold text-[17px]', inkClass)}>{profile.title}</Text>
         <Text className={cn('font-body text-sm leading-[20px] opacity-[0.85]', inkClass)}>

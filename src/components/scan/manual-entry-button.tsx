@@ -15,7 +15,9 @@ export function ManualEntryButton() {
       <Icon as={Keyboard} size={22} className="text-ink" />
       {/* `font-normal` drops the button's `font-medium`: on Android a weight on a custom
           font falls back to the system font. */}
-      <Text className="font-body-bold text-ink text-base font-normal">Saisir le code à la main</Text>
+      <Text className="font-body-bold text-ink text-base font-normal">
+        Saisir le code à la main
+      </Text>
     </Button>
   );
 }

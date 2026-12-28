@@ -31,7 +31,10 @@ describe('alternativesView', () => {
   });
 
   it('tells a network error from « aucune alternative trouvée »', () => {
-    expect(alternativesView({ ...IDLE, error: offline })).toEqual({ kind: 'error', error: offline });
+    expect(alternativesView({ ...IDLE, error: offline })).toEqual({
+      kind: 'error',
+      error: offline,
+    });
     expect(alternativesView(IDLE)).toEqual({ kind: 'empty', reason: 'no-match' });
   });
 

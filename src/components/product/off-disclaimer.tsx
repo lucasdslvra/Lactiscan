@@ -14,7 +14,9 @@ export function OffDisclaimer() {
       <Icon as={Info} size={22} strokeWidth={2} className="text-ink" />
       <Text className="font-body text-ink flex-1 text-sm leading-[20px]">
         Données issues d&apos;Open Food Facts, une base collaborative.{' '}
-        <Text className="font-body-bold text-ink text-sm">L&apos;étiquette du produit fait foi</Text>
+        <Text className="font-body-bold text-ink text-sm">
+          L&apos;étiquette du produit fait foi
+        </Text>
         , surtout en cas d&apos;allergie.
       </Text>
     </View>

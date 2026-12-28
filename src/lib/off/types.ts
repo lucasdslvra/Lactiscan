@@ -41,11 +41,7 @@ export interface OffProductResponse {
 
 /** Subset of the `sort_by` values accepted by `/api/v2/search`. */
 export type OffSortBy =
-  | 'unique_scans_n'
-  | 'scans_n'
-  | 'popularity_key'
-  | 'nutriscore_score'
-  | 'last_modified_t';
+  'unique_scans_n' | 'scans_n' | 'popularity_key' | 'nutriscore_score' | 'last_modified_t';
 
 export interface OffSearchParams {
   /** Category tag, e.g. `en:plant-based-milk-alternatives`. */

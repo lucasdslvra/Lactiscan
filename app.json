@@ -18,12 +18,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "blockedPermissions": [
-        "android.permission.RECORD_AUDIO"
-      ],
-      "permissions": [
-        "android.permission.CAMERA"
-      ],
+      "blockedPermissions": ["android.permission.RECORD_AUDIO"],
+      "permissions": ["android.permission.CAMERA"],
       "package": "com.anonymous.Lactiscan"
     },
     "web": {

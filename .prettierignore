@@ -1,0 +1,13 @@
+# Généré ou écrit par un script
+package-lock.json
+equivalences/equivalences.json
+equivalences/types.d.ts
+.expo/
+dist/
+android/
+ios/
+assets/
+
+# Écrit par Expo ou NativeWind
+nativewind-env.d.ts
+expo-env.d.ts

@@ -144,10 +144,7 @@ export function VerdictCard({
             numberOfLines={2}
             adjustsFontSizeToFit
             minimumFontScale={0.7}
-            className={cn(
-              'font-display text-[62px] uppercase leading-[54px]',
-              variant.inkClass
-            )}>
+            className={cn('font-display text-[62px] uppercase leading-[54px]', variant.inkClass)}>
             {variant.title}
           </Text>
           <View className={cn('border-t-[1.5px] pt-2', variant.ruleClass)}>

@@ -16,7 +16,7 @@ const NUTELLA =
 const BELVITA =
   'Céréale 50 % (Farine de blé 34,8 %, farine de blé complet 15,2 %), sucre, huiles végétales (palme, colza), sel, lait écrémé en poudre, perméat de lactosérum (de lait), arômes. Peut contenir œuf.';
 const BISCUIT_WORKSHOP =
-  "Farine de blé 57%, sucre de canne roux, huile de colza, sel de mer.\r\n\r\nFabriqué dans un atelier qui utilise des fruits à coque, du lait, du lupin et du soja";
+  'Farine de blé 57%, sucre de canne roux, huile de colza, sel de mer.\r\n\r\nFabriqué dans un atelier qui utilise des fruits à coque, du lait, du lupin et du soja';
 
 describe('findDairyIngredients', () => {
   it('highlights whole dairy ingredients, as in the mockup', () => {
@@ -46,9 +46,9 @@ describe('findDairyIngredients', () => {
   });
 
   it('keeps a dairy ingredient as the only one', () => {
-    expect(findDairyIngredients('LAIT (origine France), sel, ferments, conservateur : E235').names).toEqual([
-      'LAIT',
-    ]);
+    expect(
+      findDairyIngredients('LAIT (origine France), sel, ferments, conservateur : E235').names
+    ).toEqual(['LAIT']);
   });
 
   it('counts nested dairy ingredients', () => {
@@ -78,12 +78,16 @@ describe('findDairyIngredients', () => {
     expect(highlighted(`Sucre, ${text}, sel.`)).toEqual([]);
   });
 
-  it.each(['caséinate de sodium', 'protéines de lait', 'fromage de chèvre', 'babeurre', 'whey powder', 'skimmed milk'])(
-    'highlights « %s »',
-    (text) => {
-      expect(highlighted(`Sucre, ${text}, sel.`)).toEqual([text]);
-    }
-  );
+  it.each([
+    'caséinate de sodium',
+    'protéines de lait',
+    'fromage de chèvre',
+    'babeurre',
+    'whey powder',
+    'skimmed milk',
+  ])('highlights « %s »', (text) => {
+    expect(highlighted(`Sucre, ${text}, sel.`)).toEqual([text]);
+  });
 
   it('gives back the text unchanged when the parts are joined', () => {
     for (const text of [MOCKUP, NUTELLA, BELVITA, BISCUIT_WORKSHOP, '']) {

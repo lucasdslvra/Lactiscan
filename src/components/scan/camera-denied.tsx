@@ -67,10 +67,10 @@ export function CameraDenied({ permission, onRequest, onOpenSettings }: CameraDe
       </View>
 
       <View className="gap-2.5">
-        <Text className="font-mono text-ink text-[11px] tracking-[1.3px]">AUTORISATION REFUSÉE</Text>
-        <Text
-          role="heading"
-          className="font-display text-ink text-[52px] uppercase leading-[50px]">
+        <Text className="font-mono text-ink text-[11px] tracking-[1.3px]">
+          AUTORISATION REFUSÉE
+        </Text>
+        <Text role="heading" className="font-display text-ink text-[52px] uppercase leading-[50px]">
           {'La caméra\nest bloquée'}
         </Text>
         <Text className="font-body text-ink text-base leading-[23px]">

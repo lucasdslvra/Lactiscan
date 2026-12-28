@@ -155,7 +155,10 @@ export const CATEGORY_LABEL: Record<string, string> = {
 export function categoryTagLabel(categoryTag: string): string {
   return (
     CATEGORY_LABEL[categoryTag] ??
-    categoryTag.replace(/^[a-z]{2}:/, '').replace(/-/g, ' ').toLocaleUpperCase('fr-FR')
+    categoryTag
+      .replace(/^[a-z]{2}:/, '')
+      .replace(/-/g, ' ')
+      .toLocaleUpperCase('fr-FR')
   );
 }
 

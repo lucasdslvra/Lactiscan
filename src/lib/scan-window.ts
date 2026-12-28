@@ -11,7 +11,10 @@ export interface ScanWindow {
 type BarcodeGeometry = Pick<BarcodeScanningResult, 'cornerPoints' | 'bounds'>;
 
 /** Center of the detected code: mean of its corner points, else of its bounds; `null` if none. */
-export function barcodeCenter({ cornerPoints, bounds }: BarcodeGeometry): { x: number; y: number } | null {
+export function barcodeCenter({
+  cornerPoints,
+  bounds,
+}: BarcodeGeometry): { x: number; y: number } | null {
   if (cornerPoints?.length) {
     const sum = cornerPoints.reduce((acc, point) => ({ x: acc.x + point.x, y: acc.y + point.y }), {
       x: 0,

@@ -29,7 +29,8 @@ export function useAlternatives(product: OffProduct, settings: VerdictSettings) 
 
   // The search endpoint is rate limited: the parent one only runs when it is needed.
   const needsFallback =
-    !!exact.data && selectAlternatives({ category: exactProducts }, context).length < MIN_ALTERNATIVES;
+    !!exact.data &&
+    selectAlternatives({ category: exactProducts }, context).length < MIN_ALTERNATIVES;
   const parents = useCategoryParents(categoryTag ?? '', { enabled: needsFallback });
   const parentTag = parents.data ? pickParentCategory(parents.data, product) : null;
   const parent = useProductSearch(alternativesSearchParams(parentTag ?? ''), {
@@ -47,7 +48,8 @@ export function useAlternatives(product: OffProduct, settings: VerdictSettings) 
 
   // A failed background refresh keeps the cached answer: only a query without data has failed.
   const exactError = exact.data ? null : exact.error;
-  const fallbackError = (parents.data ? null : parents.error) ?? (parent.data ? null : parent.error);
+  const fallbackError =
+    (parents.data ? null : parents.error) ?? (parent.data ? null : parent.error);
   const isLoadingMore =
     needsFallback && !fallbackError && (parents.isPending || (!!parentTag && parent.isPending));
 
