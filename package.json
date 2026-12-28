@@ -29,6 +29,7 @@
     "expo-status-bar": "~57.0.1",
     "expo-symbols": "~57.0.3",
     "expo-system-ui": "~57.0.4",
+    "expo-updates": "~57.0.25",
     "expo-web-browser": "~57.0.3",
     "lucide-react-native": "^1.52.0",
     "nativewind": "^4.2.7",
@@ -67,7 +68,9 @@
     "test": "jest",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "build:apk": "npx eas-cli@latest build --platform android --profile apk",
+    "publish:update": "npx eas-cli@latest update --channel production --environment production --platform android"
   },
   "private": true,
   "jest": {
