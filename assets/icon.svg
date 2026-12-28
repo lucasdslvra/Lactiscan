@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><rect width="1024" height="1024" fill="#F3EFE6"/><g transform="translate(512 512) scale(1) translate(-512 -512)"><defs><clipPath id="c"><path d="M440 236 V336 C440 410 336 432 336 532 V796 Q336 856 396 856 H628 Q688 856 688 796 V532 C688 432 584 410 584 336 V236 Z"/></clipPath>
+<mask id="m"><rect width="1024" height="1024" fill="#fff"/><rect x="200" y="620" width="624" height="92" fill="#000"/></mask></defs>
+<g mask="url(#m)"><g clip-path="url(#c)"><rect x="388" y="522" width="30" height="282" fill="#17150F"/><rect x="444" y="522" width="62" height="282" fill="#17150F"/><rect x="532" y="522" width="26" height="282" fill="#17150F"/><rect x="584" y="522" width="52" height="282" fill="#17150F"/></g>
+<path d="M440 236 V336 C440 410 336 432 336 532 V796 Q336 856 396 856 H628 Q688 856 688 796 V532 C688 432 584 410 584 336 V236 Z" fill="none" stroke="#17150F" stroke-width="46" stroke-linejoin="round"/><rect x="404" y="160" width="216" height="76" rx="14" fill="#17150F"/></g>
+<rect x="236" y="643" width="552" height="46" fill="#FF5A3C"/></g></svg>
