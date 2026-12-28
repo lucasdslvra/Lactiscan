@@ -23,7 +23,7 @@ export function ProductTopBar({ code, mode }: { code: string; mode: MilkMode }) 
         className="border-ink h-12 w-12 items-center justify-center border-2">
         <Icon as={ArrowLeft} size={22} className="text-ink" />
       </Pressable>
-      <Text className="font-mono text-ink shrink grow text-[11px] tracking-[1.1px]">
+      <Text className="font-mono text-ink shrink grow basis-[110px] text-[11px] tracking-[1.1px]">
         EAN {formatGtin(code)}
       </Text>
       <Text className="bg-ink font-mono text-paper shrink px-2 py-1.5 text-[10px] tracking-[1px]">
