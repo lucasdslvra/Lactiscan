@@ -51,6 +51,16 @@
     },
     "runtimeVersion": {
       "policy": "fingerprint"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a59428c1-d056-4a97-9fe2-99880233dc20"
+      }
+    },
+    "owner": "lucas_dslvra",
+    "updates": {
+      "url": "https://u.expo.dev/a59428c1-d056-4a97-9fe2-99880233dc20"
     }
   }
 }
