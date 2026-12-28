@@ -33,7 +33,7 @@ export default function HistoriqueScreen() {
       contentContainerClassName="grow pb-6"
       contentContainerStyle={{ paddingTop: insets.top + 20 }}>
       <View className="gap-3.5 px-5">
-        <View className="flex-row items-end justify-between">
+        <View className="flex-row flex-wrap items-end justify-between gap-x-3">
           <Text
             role="heading"
             className="font-display text-ink text-[58px] uppercase leading-[49px]">

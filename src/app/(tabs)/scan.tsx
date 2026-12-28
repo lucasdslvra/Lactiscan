@@ -34,7 +34,9 @@ export default function ScanScreen() {
       {isFocused && <StatusBar style="light" />}
       <BarcodeScanner
         cameraEnabled={!!permission?.granted}
-        onRequestPermission={permission?.status === 'undetermined' ? () => void request() : undefined}
+        onRequestPermission={
+          permission?.status === 'undetermined' ? () => void request() : undefined
+        }
       />
     </>
   );

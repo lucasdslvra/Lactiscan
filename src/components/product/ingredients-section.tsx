@@ -28,7 +28,7 @@ export function IngredientsSection({
 
   return (
     <View className="gap-2.5 px-4 pt-[30px]">
-      <View role="heading" className="flex-row justify-between">
+      <View role="heading" className="flex-row flex-wrap justify-between gap-x-3">
         <Text className="font-mono-semibold text-ink text-[11px] tracking-[1.3px]">
           INGRÉDIENTS
         </Text>

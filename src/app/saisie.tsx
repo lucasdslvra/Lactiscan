@@ -42,7 +42,7 @@ export default function SaisieScreen() {
           className="border-ink h-12 w-12 items-center justify-center border-2">
           <Icon as={ArrowLeft} size={22} className="text-ink" />
         </Pressable>
-        <Text className="font-mono text-ink text-[11px] tracking-[1.3px]">
+        <Text className="font-mono text-ink shrink text-[11px] tracking-[1.3px]">
           QUAND LE SCAN NE PASSE PAS
         </Text>
       </View>
@@ -64,15 +64,17 @@ export default function SaisieScreen() {
           autoComplete="off"
           autoFocus
           maxLength={MAX_LENGTH}
+          // 26 px already: larger, the 13 digits would no longer fit the field.
+          maxFontSizeMultiplier={1.1}
           returnKeyType="go"
           onSubmitEditing={submit}
           placeholder="3 760123 456784"
           placeholderTextColor={LABEL.inkSoft}
           selectionColor={LABEL.link}
           style={{ fontFamily: FONTS.mono }}
-          className="border-ink bg-field text-ink h-[68px] border-2 px-4 text-[26px] tracking-[3px]"
+          className="border-ink bg-field text-ink min-h-[68px] border-2 px-4 text-[26px] tracking-[3px]"
         />
-        <View className="flex-row justify-between">
+        <View className="flex-row flex-wrap justify-between gap-x-3">
           <Text className="font-mono text-ink-muted text-xs">8, 12 OU 13 CHIFFRES</Text>
           <Text className="font-mono text-ink-muted text-xs">
             {code.length} / {MAX_LENGTH}
@@ -87,8 +89,8 @@ export default function SaisieScreen() {
       <Button
         disabled={check.status !== 'valid'}
         onPress={submit}
-        className="bg-ink active:bg-ink/90 h-[60px] justify-between rounded-none px-5">
-        <Text className="font-display-bold text-paper text-2xl font-normal uppercase tracking-[0.5px]">
+        className="bg-ink active:bg-ink/90 h-auto min-h-[60px] py-2 justify-between rounded-none px-5">
+        <Text className="font-display-bold text-paper shrink text-2xl font-normal uppercase tracking-[0.5px]">
           Afficher la fiche
         </Text>
         <Icon as={ArrowRight} size={26} strokeWidth={2.5} className="text-paper" />
@@ -107,7 +109,7 @@ function CheckStatus({ check }: { check: ManualCodeCheck }) {
         role="status"
         className="bg-verdict-free border-ink flex-row items-center gap-2.5 border-2 px-3.5 py-3">
         <Icon as={Check} size={20} strokeWidth={3} className="text-ink" />
-        <Text className="font-body-bold text-ink text-[15px]">Clé de contrôle valide</Text>
+        <Text className="font-body-bold text-ink shrink text-[15px]">Clé de contrôle valide</Text>
         <Text className="font-mono text-ink ml-auto text-[11px] tracking-[0.9px]">
           {check.format}
         </Text>

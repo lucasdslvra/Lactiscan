@@ -39,9 +39,7 @@ export function AlternativesSection({
   return (
     <View role="region" aria-label="Alternatives" className="px-4 pt-[18px]">
       <View className="flex-row items-end justify-between">
-        <Text
-          role="heading"
-          className="font-display text-ink text-[38px] uppercase leading-[34px]">
+        <Text role="heading" className="font-display text-ink text-[38px] uppercase leading-[34px]">
           {otherOptions ? 'Autres options' : 'Alternatives'}
           {'\n'}
           {without}
@@ -125,7 +123,9 @@ function NoAlternative({ reason }: { reason: keyof typeof NO_ALTERNATIVE_TEXT })
       <Text className="font-display text-ink text-3xl uppercase leading-[27px]">
         Rien de compatible
       </Text>
-      <Text className="font-body text-ink text-sm leading-[20px]">{NO_ALTERNATIVE_TEXT[reason]}</Text>
+      <Text className="font-body text-ink text-sm leading-[20px]">
+        {NO_ALTERNATIVE_TEXT[reason]}
+      </Text>
     </View>
   );
 }

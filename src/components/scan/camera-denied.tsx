@@ -67,10 +67,10 @@ export function CameraDenied({ permission, onRequest, onOpenSettings }: CameraDe
       </View>
 
       <View className="gap-2.5">
-        <Text className="font-mono text-ink text-[11px] tracking-[1.3px]">AUTORISATION REFUSÉE</Text>
-        <Text
-          role="heading"
-          className="font-display text-ink text-[52px] uppercase leading-[50px]">
+        <Text className="font-mono text-ink text-[11px] tracking-[1.3px]">
+          AUTORISATION REFUSÉE
+        </Text>
+        <Text role="heading" className="font-display text-ink text-[52px] uppercase leading-[50px]">
           {'La caméra\nest bloquée'}
         </Text>
         <Text className="font-body text-ink text-base leading-[23px]">
@@ -89,7 +89,7 @@ export function CameraDenied({ permission, onRequest, onOpenSettings }: CameraDe
                 'border-ink flex-row gap-2 py-[9px]',
                 isLast ? 'border-b-2' : 'border-b-[1.5px] border-dashed'
               )}>
-              <Text className="font-mono text-ink w-7 pt-0.5 text-xs">
+              <Text className="font-mono text-ink min-w-7 pt-0.5 text-xs">
                 {String(i + 1).padStart(2, '0')}
               </Text>
               <Text className="font-body text-ink flex-1 text-[15px]">{step}</Text>
@@ -102,7 +102,7 @@ export function CameraDenied({ permission, onRequest, onOpenSettings }: CameraDe
 
       <View className="gap-2.5">
         <Button
-          className="bg-ink active:bg-ink/90 h-[58px] justify-between rounded-none px-5"
+          className="bg-ink active:bg-ink/90 h-auto min-h-[58px] py-2 justify-between rounded-none px-5"
           onPress={canAsk ? onRequest : onOpenSettings}>
           <Text className="font-display-bold text-paper shrink text-[22px] font-normal uppercase tracking-[0.4px]">
             {canAsk ? 'Autoriser la caméra' : SETTINGS_LABEL}

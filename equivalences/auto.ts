@@ -200,11 +200,7 @@ export function updateFileText(
   const current = JSON.parse(text) as EquivalencesFile;
   if (JSON.stringify(current.auto) === JSON.stringify(auto)) return null;
 
-  const updated = replaceTopLevelValue(
-    replaceTopLevelValue(text, 'auto', auto),
-    'version',
-    today
-  );
+  const updated = replaceTopLevelValue(replaceTopLevelValue(text, 'auto', auto), 'version', today);
   if (manualText(updated) !== manualText(text)) {
     throw new Error('La partie manual a changé : fichier non écrit');
   }

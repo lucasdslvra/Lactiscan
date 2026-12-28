@@ -215,9 +215,9 @@ describe('foodProducts', () => {
   });
 
   it('omits categories without products', () => {
-    expect(foodProducts({ ...file, auto: { 'en:margarines': [containsMilk] } }, BUTTER, STRICT)).toEqual(
-      []
-    );
+    expect(
+      foodProducts({ ...file, auto: { 'en:margarines': [containsMilk] } }, BUTTER, STRICT)
+    ).toEqual([]);
     expect(foodProducts({ ...file, auto: {} }, BUTTER, STRICT)).toEqual([]);
   });
 

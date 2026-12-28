@@ -2,9 +2,9 @@ export const OFF_BASE_URL = 'https://world.openfoodfacts.org';
 
 /**
  * Open Food Facts asks every client to identify itself with `AppName/Version (contact)`.
- * Set EXPO_PUBLIC_OFF_CONTACT (e.g. in `.env.local`) to a real contact address.
+ * EXPO_PUBLIC_OFF_CONTACT (e.g. in `.env.local`) replaces the project's address.
  */
-const OFF_CONTACT = process.env.EXPO_PUBLIC_OFF_CONTACT ?? 'contact@exemple.fr';
+const OFF_CONTACT = process.env.EXPO_PUBLIC_OFF_CONTACT ?? 'lucasdslvra@gmail.com';
 
 export const OFF_USER_AGENT = `MilkApp/1.0 (${OFF_CONTACT})`;
 

@@ -55,10 +55,7 @@ export function compareAlternatives(a: OffProduct, b: OffProduct): number {
  * Parent category searched when the exact one gives too few alternatives: among the taxonomy
  * parents, the one the product itself carries, otherwise the first.
  */
-export function pickParentCategory(
-  parents: readonly string[],
-  product: OffProduct
-): string | null {
+export function pickParentCategory(parents: readonly string[], product: OffProduct): string | null {
   const valid = parents.filter((tag) => TAXONOMY_CATEGORY.test(tag));
   return valid.find((tag) => product.categories_tags?.includes(tag)) ?? valid[0] ?? null;
 }

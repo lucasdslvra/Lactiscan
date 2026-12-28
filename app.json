@@ -18,13 +18,9 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "blockedPermissions": [
-        "android.permission.RECORD_AUDIO"
-      ],
-      "permissions": [
-        "android.permission.CAMERA"
-      ],
-      "package": "com.anonymous.Lactiscan"
+      "blockedPermissions": ["android.permission.RECORD_AUDIO"],
+      "permissions": ["android.permission.CAMERA"],
+      "package": "com.lucasdslvra.lactiscan"
     },
     "web": {
       "output": "static",
@@ -52,6 +48,9 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "runtimeVersion": {
+      "policy": "fingerprint"
     }
   }
 }

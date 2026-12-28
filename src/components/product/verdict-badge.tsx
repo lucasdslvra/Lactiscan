@@ -48,7 +48,8 @@ export function VerdictBadge({ kind }: { kind: DisplayedKind }) {
       )}>
       {badge.hatched && <Hatch />}
       <VerdictIcon kind={kind} color={badge.ink} size={12} />
-      <Text className={cn('font-mono-semibold text-[10px] tracking-[0.8px]', badge.inkClass)}>
+      <Text
+        className={cn('font-mono-semibold shrink text-[10px] tracking-[0.8px]', badge.inkClass)}>
         {badge.text}
       </Text>
     </View>

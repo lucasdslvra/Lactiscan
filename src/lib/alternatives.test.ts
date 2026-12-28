@@ -72,7 +72,9 @@ describe('alternativeCategoryTag', () => {
   it('gives null without a taxonomy category', () => {
     expect(alternativeCategoryTag(product(SCANNED))).toBeNull();
     expect(alternativeCategoryTag(product(SCANNED, { categories_tags: [] }))).toBeNull();
-    expect(alternativeCategoryTag(product(SCANNED, { categories_tags: ['fr:Nutella'] }))).toBeNull();
+    expect(
+      alternativeCategoryTag(product(SCANNED, { categories_tags: ['fr:Nutella'] }))
+    ).toBeNull();
   });
 });
 
@@ -168,7 +170,9 @@ describe('selectAlternatives', () => {
   });
 
   it('keeps the most scanned products when it cuts the list', () => {
-    const many = Array.from({ length: 30 }, (_, i) => product(String(i + 1), { unique_scans_n: i }));
+    const many = Array.from({ length: 30 }, (_, i) =>
+      product(String(i + 1), { unique_scans_n: i })
+    );
     const result = select({ category: many });
     expect(result[0].product.code).toBe('30');
     expect(result.at(-1)?.product.code).toBe('21');
@@ -205,7 +209,10 @@ describe('selectAlternatives', () => {
     it('labels a parent result that carries the exact category « même catégorie »', () => {
       const result = select({
         category: [],
-        parent: [product('1', { categories_tags: [PARENT, EXACT] }), product('2', { categories_tags: [PARENT] })],
+        parent: [
+          product('1', { categories_tags: [PARENT, EXACT] }),
+          product('2', { categories_tags: [PARENT] }),
+        ],
       });
       expect(listed(result)).toEqual(['1:category', '2:parent']);
     });
@@ -219,7 +226,12 @@ describe('selectAlternatives', () => {
           product('p-a', { unique_scans_n: 10, nutriscore_grade: 'a' }),
         ],
       });
-      expect(listed(result)).toEqual(['rare:category', 'p-popular:parent', 'p-a:parent', 'p-b:parent']);
+      expect(listed(result)).toEqual([
+        'rare:category',
+        'p-popular:parent',
+        'p-a:parent',
+        'p-b:parent',
+      ]);
     });
 
     it('gives nothing when no source has a compatible product', () => {

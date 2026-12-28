@@ -1,9 +1,4 @@
-export {
-  getCategoryParents,
-  getProduct,
-  searchProducts,
-  type OffRequestOptions,
-} from './client';
+export { getCategoryParents, getProduct, searchProducts, type OffRequestOptions } from './client';
 export { OFF_USER_AGENT } from './config';
 export {
   OffError,

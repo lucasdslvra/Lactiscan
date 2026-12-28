@@ -127,7 +127,12 @@ describe('cleanProduct', () => {
       labels_tags: ['en:vegan'],
       unique_scans_n: 12,
     });
-    expect(Object.keys(product!)).toEqual(['code', 'product_name', 'labels_tags', 'unique_scans_n']);
+    expect(Object.keys(product!)).toEqual([
+      'code',
+      'product_name',
+      'labels_tags',
+      'unique_scans_n',
+    ]);
   });
 
   it('drops a name or ingredient list identical to the French one', () => {
@@ -180,7 +185,10 @@ describe('updateFileText', () => {
 
     expect(manualOf(updated)).toBe(manualOf(FILE_TEXT));
     expect(updated.slice(0, span(updated).end)).toBe(
-      FILE_TEXT.slice(0, span(FILE_TEXT).end).replace(/"version": "[^"]+"/, '"version": "2030-01-31"')
+      FILE_TEXT.slice(0, span(FILE_TEXT).end).replace(
+        /"version": "[^"]+"/,
+        '"version": "2030-01-31"'
+      )
     );
     expect(updated.endsWith('\n}\n')).toBe(FILE_TEXT.endsWith('\n}\n'));
     const parsed = JSON.parse(updated);

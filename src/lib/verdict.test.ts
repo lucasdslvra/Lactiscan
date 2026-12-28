@@ -1,12 +1,7 @@
 import { describe, expect, it } from '@jest/globals';
 
 import type { OffProduct } from '@/lib/off';
-import {
-  evaluateVerdict,
-  profileLabel,
-  type Verdict,
-  type VerdictSettings,
-} from '@/lib/verdict';
+import { evaluateVerdict, profileLabel, type Verdict, type VerdictSettings } from '@/lib/verdict';
 
 /** A complete sheet with no milk anywhere; each case overrides what it needs. */
 function product(overrides: Partial<OffProduct> = {}): OffProduct {
@@ -36,29 +31,104 @@ type Case = [situation: string, OffProduct | null, VerdictSettings, Verdict];
 // One row per situation of the « Détection du lait » table, for each mode and traces option.
 const TABLE: Case[] = [
   // 1. en:milk in the allergens, no « sans lactose » label
-  ['lait, sans label', product(withMilk), LACTOSE_FREE, { kind: 'contains-milk', acceptable: false, milkTraces: false }],
-  ['lait, sans label', product(withMilk), STRICT, { kind: 'contains-milk', acceptable: false, milkTraces: false }],
-  ['lait, sans label', product(withMilk), STRICT_NO_TRACES, { kind: 'contains-milk', acceptable: false, milkTraces: false }],
+  [
+    'lait, sans label',
+    product(withMilk),
+    LACTOSE_FREE,
+    { kind: 'contains-milk', acceptable: false, milkTraces: false },
+  ],
+  [
+    'lait, sans label',
+    product(withMilk),
+    STRICT,
+    { kind: 'contains-milk', acceptable: false, milkTraces: false },
+  ],
+  [
+    'lait, sans label',
+    product(withMilk),
+    STRICT_NO_TRACES,
+    { kind: 'contains-milk', acceptable: false, milkTraces: false },
+  ],
   // 2. en:milk in the allergens, with the « sans lactose » label
-  ['lait + label', product(withMilkAndLabel), LACTOSE_FREE, { kind: 'lactose-free', acceptable: true, milkTraces: false }],
-  ['lait + label', product(withMilkAndLabel), STRICT, { kind: 'contains-milk', acceptable: false, milkTraces: false }],
-  ['lait + label', product(withMilkAndLabel), STRICT_NO_TRACES, { kind: 'contains-milk', acceptable: false, milkTraces: false }],
+  [
+    'lait + label',
+    product(withMilkAndLabel),
+    LACTOSE_FREE,
+    { kind: 'lactose-free', acceptable: true, milkTraces: false },
+  ],
+  [
+    'lait + label',
+    product(withMilkAndLabel),
+    STRICT,
+    { kind: 'contains-milk', acceptable: false, milkTraces: false },
+  ],
+  [
+    'lait + label',
+    product(withMilkAndLabel),
+    STRICT_NO_TRACES,
+    { kind: 'contains-milk', acceptable: false, milkTraces: false },
+  ],
   // 3. en:milk only in the traces
-  ['traces seules', product(milkTracesOnly), LACTOSE_FREE, { kind: 'milk-free', acceptable: true, milkTraces: true }],
-  ['traces seules', product(milkTracesOnly), STRICT, { kind: 'traces', acceptable: true, milkTraces: true }],
-  ['traces seules', product(milkTracesOnly), STRICT_NO_TRACES, { kind: 'traces', acceptable: false, milkTraces: true }],
+  [
+    'traces seules',
+    product(milkTracesOnly),
+    LACTOSE_FREE,
+    { kind: 'milk-free', acceptable: true, milkTraces: true },
+  ],
+  [
+    'traces seules',
+    product(milkTracesOnly),
+    STRICT,
+    { kind: 'traces', acceptable: true, milkTraces: true },
+  ],
+  [
+    'traces seules',
+    product(milkTracesOnly),
+    STRICT_NO_TRACES,
+    { kind: 'traces', acceptable: false, milkTraces: true },
+  ],
   // 4. No mention of milk, ingredients filled in
-  ['aucun lait', product(), LACTOSE_FREE, { kind: 'milk-free', acceptable: true, milkTraces: false }],
+  [
+    'aucun lait',
+    product(),
+    LACTOSE_FREE,
+    { kind: 'milk-free', acceptable: true, milkTraces: false },
+  ],
   ['aucun lait', product(), STRICT, { kind: 'milk-free', acceptable: true, milkTraces: false }],
-  ['aucun lait', product(), STRICT_NO_TRACES, { kind: 'milk-free', acceptable: true, milkTraces: false }],
+  [
+    'aucun lait',
+    product(),
+    STRICT_NO_TRACES,
+    { kind: 'milk-free', acceptable: true, milkTraces: false },
+  ],
   // 5. Ingredients or allergens not filled in
-  ['incomplète', product(noIngredients), LACTOSE_FREE, { kind: 'incomplete', acceptable: false, milkTraces: false }],
-  ['incomplète', product(noIngredients), STRICT, { kind: 'incomplete', acceptable: false, milkTraces: false }],
-  ['incomplète', product(noIngredients), STRICT_NO_TRACES, { kind: 'incomplete', acceptable: false, milkTraces: false }],
+  [
+    'incomplète',
+    product(noIngredients),
+    LACTOSE_FREE,
+    { kind: 'incomplete', acceptable: false, milkTraces: false },
+  ],
+  [
+    'incomplète',
+    product(noIngredients),
+    STRICT,
+    { kind: 'incomplete', acceptable: false, milkTraces: false },
+  ],
+  [
+    'incomplète',
+    product(noIngredients),
+    STRICT_NO_TRACES,
+    { kind: 'incomplete', acceptable: false, milkTraces: false },
+  ],
   // 6. Unknown barcode
   ['code inconnu', null, LACTOSE_FREE, { kind: 'not-found', acceptable: false, milkTraces: false }],
   ['code inconnu', null, STRICT, { kind: 'not-found', acceptable: false, milkTraces: false }],
-  ['code inconnu', null, STRICT_NO_TRACES, { kind: 'not-found', acceptable: false, milkTraces: false }],
+  [
+    'code inconnu',
+    null,
+    STRICT_NO_TRACES,
+    { kind: 'not-found', acceptable: false, milkTraces: false },
+  ],
 ];
 
 describe('evaluateVerdict', () => {
@@ -79,7 +149,10 @@ describe('evaluateVerdict', () => {
   });
 
   it('ignores unrelated labels', () => {
-    const verdict = evaluateVerdict(product({ ...withMilk, labels_tags: ['en:organic'] }), LACTOSE_FREE);
+    const verdict = evaluateVerdict(
+      product({ ...withMilk, labels_tags: ['en:organic'] }),
+      LACTOSE_FREE
+    );
     expect(verdict.kind).toBe('contains-milk');
   });
 

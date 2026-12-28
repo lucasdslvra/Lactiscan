@@ -22,9 +22,9 @@ export function ScanAgainBar() {
       style={{ paddingBottom: insets.bottom + 16 }}>
       <Button
         onPress={scanAnotherProduct}
-        className="bg-ink active:bg-ink/90 h-[58px] gap-3 rounded-none">
+        className="bg-ink active:bg-ink/90 h-auto min-h-[58px] py-2 gap-3 rounded-none">
         <Icon as={ScanLine} size={24} strokeWidth={2.2} className="text-paper" />
-        <Text className="font-display-bold text-paper text-[22px] font-normal uppercase tracking-[0.4px]">
+        <Text className="font-display-bold text-paper shrink text-[22px] font-normal uppercase tracking-[0.4px]">
           Scanner un autre produit
         </Text>
       </Button>

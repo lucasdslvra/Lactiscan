@@ -25,7 +25,7 @@ jobs:
         working-directory: equivalences
     env:
       # Contact sent in the User-Agent, as Open Food Facts asks: repository variable OFF_CONTACT.
-      EXPO_PUBLIC_OFF_CONTACT: ${{ vars.OFF_CONTACT || 'contact@exemple.fr' }}
+      EXPO_PUBLIC_OFF_CONTACT: ${{ vars.OFF_CONTACT || 'lucasdslvra@gmail.com' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

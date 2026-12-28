@@ -57,9 +57,7 @@ export default function ConsultationScreen() {
         <Text className="font-mono text-ink text-[11px] tracking-[1.3px]">
           À LA MAISON · CONSULTATION
         </Text>
-        <Text
-          role="heading"
-          className="font-display text-ink text-[54px] uppercase leading-[47px]">
+        <Text role="heading" className="font-display text-ink text-[54px] uppercase leading-[47px]">
           Par quoi{'\n'}remplacer ?
         </Text>
         <SearchField

@@ -13,18 +13,20 @@ export function ProductTopBar({ code, mode }: { code: string; mode: MilkMode }) 
   const insets = useSafeAreaInsets();
 
   return (
-    <View className="flex-row items-center gap-2.5 px-4" style={{ paddingTop: insets.top + 12 }}>
+    <View
+      className="flex-row flex-wrap items-center gap-2.5 px-4"
+      style={{ paddingTop: insets.top + 12 }}>
       <Pressable
         role="button"
         aria-label="Retour"
         onPress={() => router.back()}
-        className="border-ink h-11 w-11 items-center justify-center border-2">
+        className="border-ink h-12 w-12 items-center justify-center border-2">
         <Icon as={ArrowLeft} size={22} className="text-ink" />
       </Pressable>
-      <Text className="font-mono text-ink flex-1 text-[11px] tracking-[1.1px]" numberOfLines={1}>
+      <Text className="font-mono text-ink shrink grow basis-[110px] text-[11px] tracking-[1.1px]">
         EAN {formatGtin(code)}
       </Text>
-      <Text className="bg-ink font-mono text-paper px-2 py-1.5 text-[10px] tracking-[1px]">
+      <Text className="bg-ink font-mono text-paper shrink px-2 py-1.5 text-[10px] tracking-[1px]">
         {MODE_LABEL[mode]}
       </Text>
     </View>
