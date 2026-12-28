@@ -38,6 +38,8 @@ Tout se fait depuis un navigateur, même sur un téléphone.
 2. génère l'APK sur EAS. La clé de signature est créée la première fois, puis gardée par Expo ;
 3. publie l'APK dans une release GitHub.
 
+Pour recevoir le résultat sur Discord, créer un webhook dans un salon et enregistrer son adresse dans le secret `DISCORD_WEBHOOK` du dépôt.
+
 Le lien de [docs/installation.md](docs/installation.md) pointe toujours vers la dernière release. Essayer l'APK sur un téléphone avant de prévenir les utilisateurs.
 
 Un APK signé avec une autre clé ne s'installe pas par-dessus l'ancien : garder une copie de la clé (`npx eas-cli@latest credentials`, sur un ordinateur).

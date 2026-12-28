@@ -1,0 +1,34 @@
+name: Discord
+
+# Posts the result of each APK run in a Discord channel: repository secret DISCORD_WEBHOOK.
+# Without the secret, nothing is sent. A separate workflow, so that a failure is reported too,
+# wherever it happens.
+on:
+  workflow_run:
+    workflows: [APK]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Envoyer le message
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+        run: |
+          if [ -z "$DISCORD_WEBHOOK" ]; then
+            echo "::notice::Secret DISCORD_WEBHOOK absent : aucun message envoyé."
+            exit 0
+          fi
+          case "$CONCLUSION" in
+            success) message="✅ L'APK de Lactiscan est prêt : https://github.com/$GITHUB_REPOSITORY/releases/latest/download/lactiscan.apk" ;;
+            cancelled) message="⏹️ La génération de l'APK de Lactiscan a été annulée : $RUN_URL" ;;
+            *) message="❌ La génération de l'APK de Lactiscan a échoué : $RUN_URL" ;;
+          esac
+          jq -n --arg content "$message" '{content: $content}' |
+            curl --fail --silent --show-error -H 'Content-Type: application/json' --data @- "$DISCORD_WEBHOOK"
