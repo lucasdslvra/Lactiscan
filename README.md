@@ -26,24 +26,23 @@ La CI (`.github/workflows/ci.yml`) lance le lint, Prettier, les types et les tes
 
 Il faut un compte [Expo](https://expo.dev) gratuit. Le profil `apk` de `eas.json` produit un APK relié au canal de mises à jour `production`.
 
-### Première fois
+### Générer et partager un APK
 
-```bash
-npx eas-cli@latest login
-npx eas-cli@latest init               # crée le projet Expo et écrit son identifiant dans app.json
-npx eas-cli@latest update:configure   # écrit l'adresse des mises à jour dans app.json
-npm run build:apk                     # accepter la création de la clé de signature (keystore)
-```
+Tout se fait depuis un navigateur, même sur un téléphone.
 
-Commiter ensuite `app.json`. `init` et `update:configure` doivent passer **avant** le build, sinon l'APK ne recevra aucune mise à jour.
+**Une seule fois :** créer un jeton d'accès sur [expo.dev](https://expo.dev/settings/access-tokens), puis l'enregistrer dans le dépôt sous le nom `EXPO_TOKEN` ([Settings › Secrets and variables › Actions](https://github.com/lucasdslvra/Lactiscan/settings/secrets/actions/new)).
 
-Expo garde la clé de signature. Un APK signé avec une autre clé ne s'installe pas par-dessus l'ancien : gardez-en une copie (`npx eas-cli@latest credentials`).
+**Pour chaque APK :** ouvrir [Actions › APK](https://github.com/lucasdslvra/Lactiscan/actions/workflows/apk.yml) et choisir « Run workflow ». Le workflow :
 
-### Partager un APK
+1. crée le projet Expo et complète `app.json`, au premier lancement seulement ;
+2. génère l'APK sur EAS. La clé de signature est créée la première fois, puis gardée par Expo ;
+3. publie l'APK dans une release GitHub.
 
-1. Télécharger l'APK depuis la page du build et le renommer `lactiscan.apk`.
-2. L'installer et l'essayer sur un téléphone.
-3. Créer une [release GitHub](https://github.com/lucasdslvra/Lactiscan/releases/new) et y joindre le fichier. Le lien de [docs/installation.md](docs/installation.md) pointe toujours vers la dernière release.
+Le lien de [docs/installation.md](docs/installation.md) pointe toujours vers la dernière release. Essayer l'APK sur un téléphone avant de prévenir les utilisateurs.
+
+Un APK signé avec une autre clé ne s'installe pas par-dessus l'ancien : garder une copie de la clé (`npx eas-cli@latest credentials`, sur un ordinateur).
+
+Depuis un ordinateur, `npm run build:apk` génère aussi un APK, une fois le projet relié et `npx eas-cli@latest login` fait. Il n'est pas publié dans une release.
 
 ### Publier une correction sans nouvel APK
 
@@ -70,8 +69,8 @@ npx expo-updates fingerprint:generate --platform android
 Si elles diffèrent :
 
 1. Augmenter `version` dans `app.json`.
-2. Lancer `npm run build:apk`.
-3. Partager le nouvel APK et prévenir les utilisateurs. Il s'installe par-dessus l'ancien, sans perte de données.
+2. Lancer le workflow APK.
+3. Prévenir les utilisateurs : le lien d'installation est le même. Il s'installe par-dessus l'ancien, sans perte de données.
 
 ## Quotas gratuits
 
